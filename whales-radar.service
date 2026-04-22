@@ -1,0 +1,15 @@
+[Unit]
+Description=Whales Radar Alert Bot (Binance Futures Liquidations)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/whales_radar
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/root/whales_radar/.venv/bin/python /root/whales_radar/main.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
