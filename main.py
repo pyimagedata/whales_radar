@@ -339,7 +339,7 @@ def initialize_bot_data():
         return initialize_coin_data(fallback_symbols)
 
 
-websocket_uri = "wss://fstream.binance.com/ws/!forceOrder@arr"
+websocket_uri = "wss://fstream.binance.com/market/ws/!forceOrder@arr"
 
 # Global variables
 coin_dict, coin_count, coin_res, coin_dict2, coin_count2 = initialize_bot_data()
